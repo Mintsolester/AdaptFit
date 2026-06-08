@@ -1,0 +1,6 @@
+{
+  "name": "AI Fit Coach",
+  "description": "Personalized AI-powered fitness coaching, customized training plans, and interactive progress tracking with dynamic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
